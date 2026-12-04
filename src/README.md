@@ -1,0 +1,1 @@
+This folder contains the Python implementation for the WDBC machine learning project, including data preprocessing, PCA, Logistic Regression, Linear SVM, RBF SVM, cross-validation, and model evaluation.

@@ -1,0 +1,172 @@
+{
+  "dataset": {
+    "n": 569,
+    "malignant": 212,
+    "benign": 357,
+    "features": 30,
+    "train_n": 455,
+    "test_n": 114,
+    "train_malignant": 170,
+    "test_malignant": 42
+  },
+  "methods": {
+    "seed": 42,
+    "test_size": 0.2,
+    "stratification": true,
+    "cv": "5-fold shuffled stratified",
+    "primary_tuning": "ROC-AUC",
+    "positive_class": "malignant (M) = 1"
+  },
+  "models": [
+    {
+      "model": "Majority-class baseline",
+      "pca": "No",
+      "components": 30,
+      "cv_auc": null,
+      "best_params": {},
+      "fit_seconds": null,
+      "predict_seconds": null,
+      "accuracy": 0.631578947368421,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "precision": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "tn": 72,
+      "fp": 0,
+      "fn": 42,
+      "tp": 0
+    },
+    {
+      "model": "Logistic regression",
+      "pca": "No",
+      "components": 30,
+      "cv_auc": 0.9957688338493291,
+      "best_params": {
+        "clf__C": 1
+      },
+      "fit_seconds": 0.06520219999947585,
+      "predict_seconds": 0.0006505000055767596,
+      "accuracy": 0.9649122807017544,
+      "sensitivity": 0.9285714285714286,
+      "specificity": 0.9861111111111112,
+      "precision": 0.975,
+      "f1": 0.9512195121951219,
+      "roc_auc": 0.996031746031746,
+      "tn": 71,
+      "fp": 1,
+      "fn": 3,
+      "tp": 39
+    },
+    {
+      "model": "Logistic regression",
+      "pca": "Yes",
+      "components": 17,
+      "cv_auc": 0.9950464396284829,
+      "best_params": {
+        "clf__C": 1,
+        "pca__n_components": 0.99
+      },
+      "fit_seconds": 0.13810569999623112,
+      "predict_seconds": 0.0017560000123921782,
+      "accuracy": 0.9824561403508771,
+      "sensitivity": 0.9523809523809523,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "f1": 0.975609756097561,
+      "roc_auc": 0.9966931216931216,
+      "tn": 72,
+      "fp": 0,
+      "fn": 2,
+      "tp": 40
+    },
+    {
+      "model": "Linear SVM",
+      "pca": "No",
+      "components": 30,
+      "cv_auc": 0.9944272445820432,
+      "best_params": {
+        "clf__C": 0.1
+      },
+      "fit_seconds": 0.06072350000613369,
+      "predict_seconds": 0.0008860999951139092,
+      "accuracy": 0.9824561403508771,
+      "sensitivity": 0.9523809523809523,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "f1": 0.975609756097561,
+      "roc_auc": 0.9963624338624338,
+      "tn": 72,
+      "fp": 0,
+      "fn": 2,
+      "tp": 40
+    },
+    {
+      "model": "Linear SVM",
+      "pca": "Yes",
+      "components": 17,
+      "cv_auc": 0.9951496388028896,
+      "best_params": {
+        "clf__C": 1,
+        "pca__n_components": 0.99
+      },
+      "fit_seconds": 0.18226820000563748,
+      "predict_seconds": 0.0009676999761722982,
+      "accuracy": 0.956140350877193,
+      "sensitivity": 0.9047619047619048,
+      "specificity": 0.9861111111111112,
+      "precision": 0.9743589743589743,
+      "f1": 0.9382716049382716,
+      "roc_auc": 0.9927248677248677,
+      "tn": 71,
+      "fp": 1,
+      "fn": 4,
+      "tp": 38
+    },
+    {
+      "model": "RBF SVM",
+      "pca": "No",
+      "components": 30,
+      "cv_auc": 0.9959752321981423,
+      "best_params": {
+        "clf__C": 100,
+        "clf__gamma": 0.001
+      },
+      "fit_seconds": 0.2042891999881249,
+      "predict_seconds": 0.0012857000110670924,
+      "accuracy": 0.9736842105263158,
+      "sensitivity": 0.9285714285714286,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "f1": 0.9629629629629629,
+      "roc_auc": 0.9957010582010581,
+      "tn": 72,
+      "fp": 0,
+      "fn": 3,
+      "tp": 39
+    },
+    {
+      "model": "RBF SVM",
+      "pca": "Yes",
+      "components": 17,
+      "cv_auc": 0.9958720330237358,
+      "best_params": {
+        "clf__C": 10,
+        "clf__gamma": 0.01,
+        "pca__n_components": 0.99
+      },
+      "fit_seconds": 0.6370151999872178,
+      "predict_seconds": 0.0015377000090666115,
+      "accuracy": 0.9824561403508771,
+      "sensitivity": 0.9523809523809523,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "f1": 0.975609756097561,
+      "roc_auc": 0.9970238095238095,
+      "tn": 72,
+      "fp": 0,
+      "fn": 2,
+      "tp": 40
+    }
+  ]
+}
